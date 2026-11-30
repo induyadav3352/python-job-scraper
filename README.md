@@ -31,7 +31,7 @@ https://realpython.github.io/fake-jobs/
 1. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/induyadav3352/python-job-scraper
 ```
 
 2. Navigate to the project folder:
